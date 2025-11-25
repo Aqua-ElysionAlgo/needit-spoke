@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <compiler_build/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>auto_close_overdue_needit_tasks</internal_name>
+        <label_cache>[{"name":"1c6a73b9-fd35-4d63-b8c4-40c577e1313d.item.number","label":"4 - For Each➛NeedIt Task Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_58872_needit_needit_task","column_name":"number","usedInstances":{"c3bfbceb-f6b9-4da4-9d1d-1b1daad23222":["reason"]}},{"name":"1c6a73b9-fd35-4d63-b8c4-40c577e1313d.item","label":"4 - For Each➛NeedIt Task Record","reference":"x_58872_needit_needit_task","reference_display":"NeedIt Task Record","type":"reference","base_type":"reference","usedInstances":{"c3bfbceb-f6b9-4da4-9d1d-1b1daad23222":["needit_task"]},"attributes":{"pills_draggable_inside_block":"true","pills_draggable_outside_block":"false"}},{"name":"c8084371-3caf-4af9-ba8c-c1edabd8b8d9.Records","label":"3 - Look Up Records➛NeedIt Task Records","reference":"x_58872_needit_needit_task","reference_display":"NeedIt Task Records","type":"records","base_type":"records","usedInstances":{"1c6a73b9-fd35-4d63-b8c4-40c577e1313d":["items"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"5ef60dc0-e6ce-4bd1-ae86-d30f9e0067b6.property_value","label":"1 - Get Property➛Property value","reference_display":"Property value","type":"string","base_type":"string","usedInstances":{"beff6e7e-b254-404d-baa0-a56e21949637":["days_ago"]},"attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"d72e2925-7f44-41e5-a51a-130e64f041e9"}},{"name":"beff6e7e-b254-404d-baa0-a56e21949637.calculated_date","label":"2 - Get Days Ago Date➛Calculated date","reference_display":"Calculated date","type":"glide_date","base_type":"glide_date","usedInstances":{"c8084371-3caf-4af9-ba8c-c1edabd8b8d9":["conditions"]},"attributes":{"uiType":"glide_date","uiTypeLabel":"Date","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"757780ae-ff16-4cdb-955b-cab5e881077e"}}]</label_cache>
+        <latest_snapshot/>
+        <master_snapshot/>
+        <master_snapshot_digest/>
+        <name>Auto Close Overdue NeedIt Tasks</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-25 06:35:39</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>cf76b6e38351f2100e72b1b6feaad391</sys_id>
+        <sys_mod_count>19</sys_mod_count>
+        <sys_name>Auto Close Overdue NeedIt Tasks</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="NeedIt Spoke" source="x_1869632_needit_0">5f7142eb8399b2100e72b1b6feaad3e2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="NeedIt Spoke">5f7142eb8399b2100e72b1b6feaad3e2</sys_scope>
+        <sys_update_name>sys_hub_flow_cf76b6e38351f2100e72b1b6feaad391</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-25 07:08:09</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record display_value="Created 2025-11-24 23:08:10">93ed3aa38391f2100e72b1b6feaad333</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=cf76b6e38351f2100e72b1b6feaad391"/>
+    <sys_variable_value action="delete_multiple" query="document_key=cf76b6e38351f2100e72b1b6feaad391"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=cf76b6e38351f2100e72b1b6feaad391"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=cf76b6e38351f2100e72b1b6feaad391^sys_idNOT IN4b76b6e38351f2100e72b1b6feaad392"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>cf76b6e38351f2100e72b1b6feaad391</id>
+        <name>Auto Close Overdue NeedIt Tasks</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-25 06:35:39</sys_created_on>
+        <sys_id>4b76b6e38351f2100e72b1b6feaad392</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-25 06:35:39</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=4b76b6e38351f2100e72b1b6feaad392"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=cf76b6e38351f2100e72b1b6feaad391"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=cf76b6e38351f2100e72b1b6feaad391"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=cf76b6e38351f2100e72b1b6feaad391"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=cf76b6e38351f2100e72b1b6feaad391^sys_idNOT INcc96f6e38351f2100e72b1b6feaad3f6"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Auto Close Overdue NeedIt Tasks">cf76b6e38351f2100e72b1b6feaad391</flow>
+        <generation_source/>
+        <name>Weekly</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-25 06:36:00</sys_created_on>
+        <sys_id>cc96f6e38351f2100e72b1b6feaad3f6</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-25 06:53:56</sys_updated_on>
+        <trigger_definition display_value="Weekly">cf352104c32222002841b63b12d3ae1f</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/+1STWvbQBD9K2bPqpAsJ3F1KwRDD22gMekhBDHaHdlL90Ndreyowf+9s5KsurVbCORYsQftm9k38x7v8YUpKFGxnN1CN7PV7CviNxYxaTw6A2rd1UhFAV1hq2I/FDUYAd66juXetRixylm9Rl0r8NRdgWoItE6gY3maRGwHqsX7rvkoiIsIDOhz1r6J0Cv6F7Ihsu5hhFZOUi/hfCuVcGhY/vgUsRocEfkw5eWPkgyT+PXyCtJkwbM5fUkyXy7S8jor07nIAEVGhJfVX9zPX7LiRCQ+ezQCxWTAmU0OQdwZ1U0dW7J5cETDcyN/EP8iCX0VkhKOQ226FqMtA8y3VnK8q720ZkA8lGp8w61qtfk86AiGYgWt8kdDCWkb4sM6rByWGDeq7rd2/+U4cCVNL28sKstBTTfw3smy9dgE+1GhJqJCQ11LsylqZ3eyf0y76Hij6BJXyu5paCM3JgYeFo/JIYhXhN/28AM4GVR8Ihp6fOjVF9/bMHfQMW5cDKIPU1ZWEtUYr4Y7WfsPNGB3jOMh+pX0tSRXziLeb1j4ofbKhP894iPfMdvp+5vkXZLSmc2zPEnovDrVcLP4R6rT5UmqR6W/7+Iv6D1V8jY57qn+B/ntg/z0E0HHbd20BQAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>weekly</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=cf76b6e38351f2100e72b1b6feaad391^sys_idNOT IN7aaa7aeb8351f2100e72b1b6feaad389,c367feab8311f2100e72b1b6feaad38f,dc273e278351f2100e72b1b6feaad37b"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Auto Close Overdue NeedIt Tasks">cf76b6e38351f2100e72b1b6feaad391</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-25 06:53:56</sys_created_on>
+        <sys_id>7aaa7aeb8351f2100e72b1b6feaad389</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="NeedIt Spoke">5f7142eb8399b2100e72b1b6feaad3e2</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-25 07:01:30</sys_updated_on>
+        <ui_id>c8084371-3caf-4af9-ba8c-c1edabd8b8d9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VXTU/jMBD9K1XOaZU06Qe9rUBIHAAJEBeWtZzYaS1cJxs7/aDqf99xHKelLVC6ZRdOle0Zz5vn9xz3YeEw4gycfhJ6HvY7/Z7nBYHndbtBjP0oCrpx5EVh5LiOwGMKkQpHnMJwgnmhxzPU6fd7bSQoJUzZH4XlEwQRJjOO5/dV7BUsXqjGnVmMR4yTnApn8PDoOhnOoYCiuTNYbCypeUYRxxHlsMedrt+40mDcvbG/SN7uRRewQyTM1mlONBbPdehMUUEolEowl9R1xlgQrNJ8Xs/kFJNrwVcTIyYU7Ojo4Jlkz7B939NxCYW2YmrW6iGqiDLT8ShlMb3OFEuFmTFAzWLKi7G4Mg1oimmCC64sxTBTSNiPZhqzBlEhSm5H6fTGFjxnomyvWuRpjHk9wkrlLCoUlfosKKdj2AiNcZYxMURZnk5YmQxYxq0hh0Er4ekUiko2FC0ca+AtoAi3zmH+rJy+xznTXVzCNpAMgBiH00aGdJkWecnKBMW8kOVCjoU0eznLkiv0u9AoTddVf8hQBAEyzlmmfkDChFatLN295N3xVpKIUwH6hZpyTeNSYUV/FpBL/F+kAHrtOF4sIpokXdqjzajdCZuhF5JmhLHXxJ0ubfsn4Uk36LWA3rjgkEXK3OVy2xyfU+Qwk52us7AvgzuTd9Fa2e3FXGU3/2h2A7j/yXAqL76e395zkGn4HRvFvTdF0Fmdt0xzhQxzaz7aFv3BCj1nlJMXn4E9wNnkay22RjR/DW8l0ETX2PgetL/99+BLyhMAEWT4ZoIzUX6OAehxdOu9fXmdbOigPP6121/PYRlvqxc3VNp4PvyWLc/V6ncPkDbxFhA17gzKHcDt/Wq3r6QbHE26Qftj0gXhPCxq9DVrOwi2ry59dDb+WcfjzXhQ11qCv3yspX96WE3/ozXbuuaGN4MPmXNdWWbl7BWBHflN94rZ3M909whSq3rImBVNGRlStapuo0iqppg/7Vqv1FV7qGzvr9+H4Zve6/orn4EHUE4lHNX6A9GHx8b29eC7Zvqw2+FCKDosydsXos28xLPGTY1xJ/DqimB1jUrT4RHfX//i82aJ3+key/+3+EN0qIQf/wBDqI5Pww8AAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7aaa7aeb8351f2100e72b1b6feaad389"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Get Days Ago Date">76ba8a6f83d9b2100e72b1b6feaad390</action_type>
+        <action_type_parent display_value="Get Days Ago Date">a4a8466b83d9b2100e72b1b6feaad3eb</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Auto Close Overdue NeedIt Tasks">cf76b6e38351f2100e72b1b6feaad391</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-25 06:39:45</sys_created_on>
+        <sys_id>c367feab8311f2100e72b1b6feaad38f</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="NeedIt Spoke">5f7142eb8399b2100e72b1b6feaad3e2</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-25 07:01:30</sys_updated_on>
+        <ui_id>beff6e7e-b254-404d-baa0-a56e21949637</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/41SS2vjMBD+K4vOtvEjsZ3cFkqh0G5hH72UYsbW2BHIkirLab0h/31HthNKe9mjPo2+1+j5xARne1ZmNZSQt2XGd3WaxDEWaZ3UeYsAPNttWcAU9EiTHKahgk4TcgQ5euh02mKbx7yJQ8wbDDc1T0LAMg95Frc7jOO8qPPIWG3Quqma353PxMDFYCRMTysRIc1BSG5Rsf3zS8AMWFJ1aNn+9OnKTQYrCTVKeninHHY0Ffx3msvLG4rzbYnzNaDXIERc2bXl3ksSMHx3qDiSWgtywID1oDg4bSe2d3YkwCLwRyWn68SBeJaQPbwP4i9Rb2I/1yKlatYCrsdqLefSixYNPhontFoQB7W8lKbl2Ksfi39fK7YwSveh1nEgPjTesjexOmp/HfTbz4vgrVBzuvVS6gbk9QTOWVGPDge/ilH8/lzNAt1/WQhK7Emz6sEYobqKfsFRzDpku486SYeolfqN/A2iUxE0PmNEZUJ0S/jNDD+BFT7wA9Gsen+UeB3xzi98m6Q8S/I0LBuk/8eLNNxlDYQAG4CizIo0j9l5Lrd6HX2spaa1kGrplAaGxgrjvpOFI67Zzy//AJCWx8MlAwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c367feab8311f2100e72b1b6feaad38f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Get Property">fd674ea783d9b2100e72b1b6feaad33e</action_type>
+        <action_type_parent display_value="Get Property">4062ce2f8399b2100e72b1b6feaad326</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Auto Close Overdue NeedIt Tasks">cf76b6e38351f2100e72b1b6feaad391</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-25 06:38:29</sys_created_on>
+        <sys_id>dc273e278351f2100e72b1b6feaad37b</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="NeedIt Spoke">5f7142eb8399b2100e72b1b6feaad3e2</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-25 06:53:56</sys_updated_on>
+        <ui_id>5ef60dc0-e6ce-4bd1-ae86-d30f9e0067b6</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/5VRXW/bMAz8L3pODH/EjZO3oUOBAdsyrFtfusKgJDoRIEuuLKXxiv73UbaTAdlL98jjkbw7Pr4yJdmWFfJmvUJYV4Xc8DxLU1znPOM3DQLIYlWwBTPQIjE7Zzt0fiDkCDpE6FSXVbXOa4MolU8geHurbY+7IzoZ8JcjrlR9p2F4+I8RcVBaOjRs+/i0YB04EuDRse3rVcsPHdYaOGrafO+dMnsaf6+v8+C3v8b+tRpPENKfl1sno5JswfDk0UikYw3oHhesBSPBWzewrXeBAIcgd0YPF8ZBGU/LWOSeevWbNldpmkZmg+RK4NS9lPWc3gSLg1UCd51X1kyIB67nGWF1aM3XyUDMHRsI2p9zJyT0tA+7KDrKmDU19wf78v188E6Z0d/c1FaAvlTgKQUePPbxFUH9uMpmQj5f/wM1tnSxbqHrCKkp3aMar5DoNtlrKpJG2xdS16u9SUBEhwmFCckd4R9H+AGcina/0Bp047mfRj0H/DT+eyOQY1ks8yorl6sVFMtN1hRLKHlTik3OueDsbYy2fg7R1BTSHEc9JUqEXjjV+Q8k4Yiz87enPxW9Jm0uAwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=dc273e278351f2100e72b1b6feaad37b"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=cf76b6e38351f2100e72b1b6feaad391^sys_idNOT IN990c36af8351f2100e72b1b6feaad3d6"/>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Auto Close Overdue NeedIt Tasks">cf76b6e38351f2100e72b1b6feaad391</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>1c6a73b9-fd35-4d63-b8c4-40c577e1313d</parent_ui_id>
+        <show_stages>false</show_stages>
+        <subflow display_value="Handle Overdue NeedIt Tasks">e0a33a6f8311f2100e72b1b6feaad316</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/8VUXW+bQBD8KxbPBgGHDfFbpCpSpDaRmjQvaYSWuz371OMgx+HEtfzfuxhs57tpVLWP7O3u7MzucL32lPBm3jQBxmAqMxZFMo7CENO4iIqpRADBoswbewZKpEyDKJTLHTQ/KLgE3XbR9TriU0hZceRLwSZ+IqbMLzKe+EnIJ2mKEYuYCJTDcrOhOqGaWsPqaiinCF8oLSwab3Z9M/ZqsATn0Hqz9ZMnt6ox11CgpsKvKJFeOFKH9xLZ1Z4Rk1M3Gpi8SK/DoqB9gFJZ0U0VjT28d2gEEqoE3eDYK8EIcJVdeTNnWwpYBHFu9GqfsVDG9XRLuG/UT2rO4vGD/jPvPp9kWRrnwyCP59kn5oOABxqXfQZfVIrjee1UZXokB4X+bWNe6bY0Z70G3X5QQqvdg/20DYFi3THuOAyE5MWiutsv4USZrTjDo6446P0XOGdV0Tpsup226vK5tn3w8wu7RY0l4eYl1LUy87y21VJtsWj0Mphr+gikru5oxkbNTQC8UyCgfUBwQvFP2/AVWNXJ8YXaUHGH+M2o2xZPu9sRGIcpoPQzzpifMOB+JsMjP8RJEsoonWDBvM12C/lt21HrpRpEyXvFKaHhVtXumEZY4sB/Mx6cFr95oIwfTpGup6GWB5Mdt64acV01OKqWaEWL2+Odjf7AfYFpywLtZvPdPrfh3wf4mKsv6FLMfGfpdyh2+B0Mkj2VcDBys2s8uDh+28VD5D02zsIwfGzkV+z6pkf/qxP34jy24X4Z/8SDGdBPCiLwZZoUflKQ/SCS0o+KLGMsyzge4Yc9ePMLhkLp+u8GAAA=</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-25 06:59:50</sys_created_on>
+        <sys_id>990c36af8351f2100e72b1b6feaad3d6</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="NeedIt Spoke">5f7142eb8399b2100e72b1b6feaad3e2</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-25 07:01:30</sys_updated_on>
+        <ui_id>c3bfbceb-f6b9-4da4-9d1d-1b1daad23222</ui_id>
+        <updation_source/>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=cf76b6e38351f2100e72b1b6feaad391^sys_idNOT INa0babaeb8351f2100e72b1b6feaad34f"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">ad6cb6ef8351f2100e72b1b6feaad3da</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Auto Close Overdue NeedIt Tasks">cf76b6e38351f2100e72b1b6feaad391</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-25 06:54:03</sys_created_on>
+        <sys_id>a0babaeb8351f2100e72b1b6feaad34f</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="NeedIt Spoke">5f7142eb8399b2100e72b1b6feaad3e2</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-25 07:08:09</sys_updated_on>
+        <ui_id>1c6a73b9-fd35-4d63-b8c4-40c577e1313d</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51Sy27jMAz8F50Tw48gtXMrUBToYVugW/SyKAxaohNhZUkryUldw/++VOykRY892RySwxmRIzN9sH3wL+bWe7nXbPfnbcWkjhj9j0xDh2zHZMDOsxU7gupjPI68TMtNcZOtCw7tegNttW6g5GueoYBGlE0pquQZuXHCTxO1CumtguH15wz8IJVwuIi04EhbQMd247dUGCzWChpUNGhhoH4pKMwq0VZZWvEi3xZ5mublJmu2RZPlogAUW6q7dD4spr+9QWSn0F156RNV5OmK4XtALZAGtaA8rlgHWkAwbmC74HoCHIJ40mq4VhykDkTHYu27lx/EnaVpLGyRHHGck9ewXh5yhvnBSI5PNkijZyRAo5YeblTf6cdZflwBttCrcFkBIb0nPrRRc1SxSGp/H8zp+TLwXuqzvyWpDAd1jSAEJ5s+oI9rQIUdEdUdWCv1vrbOHOW5mbR0yV5RkLTKnGhoPLcEeBSe0BNBck/43Rl+BSeji19EQ83T2X39r49zZx+L4no2TQWeO2nDLdEdcRE3vcV7nZn8fBgCufQ08CViD5crj4mBliz5V+hk3N8o9ROb/gPaVI5GLwMAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=cf76b6e38351f2100e72b1b6feaad391"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=cf76b6e38351f2100e72b1b6feaad391"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_cf76b6e38351f2100e72b1b6feaad391"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_cf76b6e38351f2100e72b1b6feaad391"/>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=cf76b6e38351f2100e72b1b6feaad391"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=cf76b6e38351f2100e72b1b6feaad391"/>
+</record_update>
